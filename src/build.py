@@ -3,11 +3,12 @@
 
     python3 src/build.py .
 
-Text lives in src/content.py, styles in src/site.css, behaviour in src/site.js (copied to assets/ with a ?v= hash).
+Text lives in src/content.py, styles in src/site.css, behaviour in src/site.js (copied to assets/ with a ?v= hash; images get one too).
 """
 import hashlib
 import html
 import os
+import re
 import shutil
 import sys
 
@@ -44,6 +45,17 @@ def ver(path):
         return hashlib.sha1(f.read()).hexdigest()[:8]
 
 
+IMAGE = re.compile(r"assets/([\w./-]+?\.(?:webp|png|jpg))(?!\?)")
+CSS_IMAGE = re.compile(r"url\(([\w./-]+?\.(?:webp|png|jpg))\)")
+
+
+def stamp(text, css=False):
+    """Add ?v=<hash> to every image URL so a changed screenshot is fetched at once, not served from cache."""
+    if css:
+        return CSS_IMAGE.sub(lambda m: f"url({m[1]}?v={ver(os.path.join(ROOT, 'assets', m[1]))})", text)
+    return IMAGE.sub(lambda m: f"assets/{m[1]}?v={ver(os.path.join(ROOT, 'assets', m[1]))}", text)
+
+
 def mb(n):
     return f"{n / 1_000_000:.1f}".rstrip("0").rstrip(".") if n < 10_000_000 else f"{round(n / 1_000_000)}"
 
@@ -61,7 +73,7 @@ def page(key):
     up = "../" if t["path"] else ""
     privacy = f"{up}privacy.html#{'zh' if key == 'zh' else 'en'}"
     releases = f"https://github.com/{REPO}/releases"
-    css_v, js_v = ver(os.path.join(SRC, "site.css")), ver(os.path.join(SRC, "site.js"))
+    css_v, js_v = ver(os.path.join(ROOT, "assets", "site.css")), ver(os.path.join(ROOT, "assets", "site.js"))
     url = lambda k: RELEASE + FILES[k][0]  # noqa: E731
     fill = lambda s: s.format(privacy=privacy, releases=releases, series=SERIES[key], url=url("mac-x64"))  # noqa: E731
 
@@ -240,11 +252,12 @@ def page(key):
 
 
 os.makedirs(os.path.join(ROOT, "assets"), exist_ok=True)
-for name in ("site.css", "site.js"):
-    shutil.copyfile(os.path.join(SRC, name), os.path.join(ROOT, "assets", name))
+with open(os.path.join(SRC, "site.css")) as f, open(os.path.join(ROOT, "assets", "site.css"), "w") as g:
+    g.write(stamp(f.read(), css=True))
+shutil.copyfile(os.path.join(SRC, "site.js"), os.path.join(ROOT, "assets", "site.js"))
 for key in T:
     out_dir = os.path.join(ROOT, T[key]["path"])
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "index.html"), "w") as f:
-        f.write(page(key))
+        f.write(stamp(page(key)))
 print("built", ", ".join(os.path.join(T[k]["path"], "index.html") for k in T))
