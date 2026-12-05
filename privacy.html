@@ -1,0 +1,101 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reality File Transfer · Privacy Policy</title><style>:root{color-scheme:light dark}*{box-sizing:border-box}body{font:17px/1.7 system-ui,sans-serif;max-width:820px;margin:0 auto;padding:36px 24px 70px}h1,h2,h3{line-height:1.25}h1{font-size:2rem}h2{margin-top:2.2em;border-top:1px solid #8d9399;padding-top:1.2em}h3{font-size:1.13rem}a{color:#1769a5}table{border-collapse:collapse}td,th{padding:6px 12px;border:1px solid #87919a;text-align:left}nav a{margin-right:24px}@media(prefers-color-scheme:dark){a{color:#8cc7fc}}</style></head><body><nav><a href="#zh">简体中文</a><a href="#en">English</a></nav><h1>Reality File Transfer 隐私说明 / Privacy</h1>
+<p>适用于 Reality File Transfer 1.0（PICO 头显、macOS、Windows）。 · Applies to Reality File Transfer 1.0 (PICO headset, macOS, Windows).</p>
+<h2 id="zh" lang="zh-CN">简体中文</h2>
+<p>开发者为 <strong>The Reality Team</strong>。隐私问题请联系 <a href="mailto:therealityteam2026@gmail.com">therealityteam2026@gmail.com</a>。更新日期为 2026 年 12 月 1 日。</p>
+<p><strong>一句话：文件只在你局域网内的设备之间直接传输，不经过任何服务器；应用不需要账号，自身不收集、不上传任何数据。</strong></p>
+<h3>应用会在局域网内发送什么</h3>
+<ul>
+<li><strong>设备信息</strong>：设备名称、平台（PICO / Mac / Windows）、型号、随机生成的设备 ID 和端口号。用 UDP 广播
+  （端口 38521）告诉同一网络里的其他 Reality File Transfer，让它们能发现你。</li>
+<li><strong>你选择发送的文件</strong>：通过 HTTP（端口 38520 起）直接发给你点选的设备，对方确认接收后才开始传输。</li>
+</ul>
+<p>传输<strong>没有加密</strong>（1.0 版本）。同一网络中的其他人理论上可能截获内容，请在家庭、办公室等可信网络中使用。
+“仅信任的设备”只按设备 ID 识别对方，而设备 ID 会在局域网内广播，因此在公共或共享网络中请保持默认的“每次询问”。</p>
+<h3>应用在本机保存什么</h3>
+<ul>
+<li>设置：设备名称、设备 ID、接收方式、信任的设备列表、文件显示方式和排序、界面语言。</li>
+<li>传输记录：对方设备名称、方向、文件数量与大小、状态、时间，以及接收文件的保存位置（最多保留 200 条）。
+  可在传输记录中“清除已结束”。</li>
+<li>收到的文件：PICO 存在 <code>Download/Reality File Transfer</code>；Mac / Windows 默认存在“下载/Reality File Transfer”。</li>
+</ul>
+<p>这些内容只保存在本机。PICO 上卸载应用即删除；Mac / Windows 上保存在应用数据目录（macOS：<code>~/Library/Application Support/Reality File Transfer</code>，Windows：<code>%APPDATA%\Reality File Transfer</code>），删除该目录即可清除。从 PICO Transfer 升级时，桌面应用继续使用名为 <code>PICO Transfer</code> 的原应用数据目录，三端都沿用原接收位置。收到的文件不会被自动删除。</p>
+<p>中断发送的文件清单、路径、修改时间和对端会话信息可能保存在头显应用专用存储，用于恢复最近的 20 次可继续发送。启用系统备份或设备迁移时，系统可能处理符合条件的应用数据。含设备标识的设置文件已排除。卸载后，共享下载目录内已接收的文件仍由你管理。</p>
+<h3>PICO 端权限</h3>
+<table>
+<thead>
+<tr>
+<th>权限</th>
+<th>用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>网络、Wi-Fi 状态、组播</td>
+<td>发现附近设备并传输文件</td>
+</tr>
+<tr>
+<td>读取图片 / 视频 / 音频</td>
+<td>在文件库中列出可发送的媒体文件</td>
+</tr>
+<tr>
+<td>所有文件访问（可选）</td>
+<td>扫描整个存储，列出文档、安装包、压缩包等；不授予时只显示媒体文件</td>
+</tr>
+<tr>
+<td>通知、前台服务</td>
+<td>显示传输进度和收到文件的请求，让传输在后台也能继续</td>
+</tr>
+</tbody>
+</table>
+<p>macOS 首次使用时会询问是否允许访问本地网络，拒绝后将无法发现和传输。</p>
+<h2 id="en" lang="en">English</h2>
+<p><strong>The Reality Team</strong> develops Reality File Transfer. For privacy questions contact <a href="mailto:therealityteam2026@gmail.com">therealityteam2026@gmail.com</a>. Last updated December 1, 2026.</p>
+<p><strong>In short: files travel directly between devices on your local network and never pass through a server.
+The app needs no account and does not collect or upload any data of its own.</strong></p>
+<h3>What the app sends on your local network</h3>
+<ul>
+<li><strong>Device information</strong>: device name, platform (PICO / Mac / Windows), model, a randomly generated device
+  ID and port, announced by UDP broadcast (port 38521) so other Reality File Transfer devices can find you.</li>
+<li><strong>Files you choose to send</strong>: sent over HTTP (port 38520 and up) directly to the devices you pick, and only
+  after the receiver accepts.</li>
+</ul>
+<p>Transfers are <strong>not encrypted</strong> in 1.0; someone else on the same network could in principle intercept them,
+so use it on trusted networks such as home or office. "Trusted only" recognises devices by their ID, which is
+broadcast on the network, so keep the default "Always ask" on public or shared networks.</p>
+<h3>What the app stores on your device</h3>
+<ul>
+<li>Settings: device name, device ID, receive mode, trusted devices, file view and sort order, language.</li>
+<li>Transfer history: the other device's name, direction, file count and size, status, time, and where received
+  files were saved (up to 200 entries; "Clear finished" removes them).</li>
+<li>Received files: <code>Download/Reality File Transfer</code> on PICO; <code>Downloads/Reality File Transfer</code> by default on Mac and Windows.</li>
+</ul>
+<p>All of this stays on your device. On PICO, uninstalling the app removes it; on Mac and Windows it lives in the app data folder (macOS: <code>~/Library/Application Support/Reality File Transfer</code>, Windows: <code>%APPDATA%\Reality File Transfer</code>) — delete that folder to clear it. Upgrades from PICO Transfer keep the existing receive location on all platforms and the existing <code>PICO Transfer</code> app data folder on desktop. Received files are never deleted automatically.</p>
+<p>The headset can retain file lists, local paths, modification times and peer session information for the 20 most recent resumable sends. System backup or device migration can process eligible app data if enabled. The settings file containing the device ID is excluded. Files already received in shared Downloads remain under your control after uninstalling.</p>
+<h3>PICO permissions</h3>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Network, Wi-Fi state, multicast</td>
+<td>Find nearby devices and transfer files</td>
+</tr>
+<tr>
+<td>Read images / video / audio</td>
+<td>List media files you can send</td>
+</tr>
+<tr>
+<td>All files access (optional)</td>
+<td>Scan the whole storage for documents, apps, archives; without it only media is listed</td>
+</tr>
+<tr>
+<td>Notifications, foreground service</td>
+<td>Show progress and incoming requests; keep transfers going in the background</td>
+</tr>
+</tbody>
+</table>
+<p>On macOS the system asks once for local network access; without it the app cannot find devices or transfer.</p></body></html>

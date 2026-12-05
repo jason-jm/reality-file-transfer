@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reality File Transfer · PICO、Mac、Windows 局域网互传文件</title>
+<meta name="description" content="在 PICO 头显、Mac 和 Windows PC 之间通过局域网互传文件和整个文件夹。不经过云端，不需要账号，断网后从断点继续。三端免费下载。">
+<link rel="canonical" href="https://jason-jm.github.io/reality-file-transfer/">
+<link rel="alternate" hreflang="zh-CN" href="https://jason-jm.github.io/reality-file-transfer/">
+<link rel="alternate" hreflang="en" href="https://jason-jm.github.io/reality-file-transfer/en/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Reality File Transfer · PICO、Mac、Windows 局域网互传文件">
+<meta property="og:description" content="在 PICO 头显、Mac 和 Windows PC 之间通过局域网互传文件和整个文件夹。不经过云端，不需要账号，断网后从断点继续。三端免费下载。">
+<meta property="og:image" content="https://jason-jm.github.io/reality-file-transfer/assets/og-zh.jpg">
+<meta property="og:url" content="https://jason-jm.github.io/reality-file-transfer/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#EEF2F9">
+<link rel="icon" type="image/png" href="assets/icon/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon/touch.png">
+<link rel="preload" as="image" href="assets/shots/pico-select-zh-md.webp" imagesrcset="assets/shots/pico-select-zh-sm.webp 960w, assets/shots/pico-select-zh-md.webp 1600w" imagesizes="(max-width: 900px) 92vw, 900px">
+<link rel="stylesheet" href="assets/site.css?v=ece79780">
+<script src="assets/site.js?v=d4840157" defer></script>
+</head>
+<body data-release="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/">
+<a class="skip" href="#main">跳到正文</a>
+<header class="nav" id="top">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Reality File Transfer">
+      <span class="icon sm" aria-hidden="true"><img class="l0" src="assets/icon/bg.webp" alt=""><img class="l1" src="assets/icon/fg2.webp" alt=""><img class="l2" src="assets/icon/fg3.webp" alt=""></span>
+      <span class="brand-name">Reality File Transfer</span>
+    </a>
+    <nav class="nav-links" aria-label="页面导航"><a href="#how">怎么用</a><a href="#features">功能</a><a href="#download">下载</a><a href="#faq">常见问题</a></nav>
+    <a class="lang" href="en/" hreflang="en" lang="en">English</a>
+    <a class="btn small grad" href="#download">下载</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-in">
+      <span class="icon xl hero-icon" aria-hidden="true"><img class="l0" src="assets/icon/bg.webp" alt=""><img class="l1" src="assets/icon/fg2.webp" alt=""><img class="l2" src="assets/icon/fg3.webp" alt=""></span>
+      <p class="eyebrow">PICO · macOS · Windows</p>
+      <h1>把文件夹传进头显，<br>再把录屏传回电脑。</h1>
+      <p class="lede">Reality File Transfer 让 PICO 头显、Mac 和 Windows PC 在同一个局域网里自动找到彼此，互相发送文件和整个文件夹。文件在设备之间直接传输，不经过云端，也不需要注册账号。</p>
+      <div class="cta" data-cta>
+        <a class="btn grad big" href="#download" data-primary
+           data-mac="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-mac-arm64.dmg" data-win="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-Setup-1.0.1-win-x64.exe" data-pico="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-pico.apk"
+           data-label-mac="下载 Mac 版" data-label-win="下载 Windows 版" data-label-pico="下载 PICO 版"><svg class="i" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span>免费下载</span></a>
+        <a class="btn ghost big" href="#download">全部平台</a>
+      </div>
+      <p class="cta-alt" data-intel hidden>Intel 芯片的 Mac？<a href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-mac-x64.dmg">下载 Intel 版</a></p>
+      <p class="meta"><span>版本 1.0.1</span> · <span>免费</span> · <span>macOS 13+</span> · <span>Windows 10/11</span> · <span>PICO OS 6</span></p>
+    </div>
+    <div class="stage">
+      <button class="zoom stage-pico" type="button" aria-label="PICO 上选中了三张照片，底部的发送栏列出 MacBook Pro 和 iMac"><img class="win" src="assets/shots/pico-select-zh-md.webp" srcset="assets/shots/pico-select-zh-sm.webp 960w, assets/shots/pico-select-zh-md.webp 1600w, assets/shots/pico-select-zh.webp 2560w" sizes="(max-width: 900px) 92vw, 900px" alt="PICO 上选中了三张照片，底部的发送栏列出 MacBook Pro 和 iMac" data-full="assets/shots/pico-select-zh.webp" fetchpriority="high" decoding="async"></button>
+      <button class="zoom stage-mac" type="button" aria-label="Mac 上弹出确认：PICO Space Pro 想发送 3 个文件"><img class="win" src="assets/shots/mac-incoming-zh-md.webp" srcset="assets/shots/mac-incoming-zh-sm.webp 960w, assets/shots/mac-incoming-zh-md.webp 1600w, assets/shots/mac-incoming-zh.webp 2560w" sizes="(max-width: 900px) 60vw, 520px" alt="Mac 上弹出确认：PICO Space Pro 想发送 3 个文件" data-full="assets/shots/mac-incoming-zh.webp" fetchpriority="high" decoding="async"></button>
+    </div>
+  </section>
+
+  <section class="how" id="how">
+    <div class="wrap">
+      <p class="kicker">怎么用</p>
+      <h2>三步，不用设置</h2>
+      <ol class="steps"><li class="step"><span class="num">1</span><h3>两边都打开</h3><p>在头显和电脑上各装一个，连同一个 Wi‑Fi，设备会自动出现在对方的列表里。用数据线连着电脑的 PICO 会直接走 USB。</p></li><li class="step"><span class="num">2</span><h3>选设备，放文件</h3><p>电脑上把文件或文件夹拖进窗口；头显上勾选文件，点一下设备名。可以同时发给好几台。</p></li><li class="step"><span class="num">3</span><h3>对方点接收</h3><p>接收方先看到是谁发来的、有哪些文件、一共多大，确认后才开始传。</p></li></ol>
+    </div>
+  </section>
+
+  <div class="features wrap" id="features">
+      <section class="feature " id="folders">
+        <div class="feature-text">
+          <p class="kicker">从电脑发送</p>
+          <h2>整个文件夹，原样送到</h2>
+          <p class="body">在 Mac 或 Windows 上选中头显，把项目文件夹拖进窗口，发送前能看到一共几项、多少个文件、多大。对方收到的是同样的目录结构，不同子文件夹里的同名文件也各自留在原处。</p>
+          <ul class="points"><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>按住 ⌘ 或 Ctrl 点选，一次发给多台设备</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>用数据线连着的 PICO 标着 USB，排在最前面</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>找不到对方时，输入它显示的 IP 地址添加</span></li></ul>
+        </div>
+        <figure class="feature-shot mac">
+          <button class="zoom" type="button" aria-label="Mac 版：选中 PICO Space Pro，待发送的是一个文件夹、一段录屏和一份 PDF"><img class="win" src="assets/shots/mac-send-zh-md.webp" srcset="assets/shots/mac-send-zh-sm.webp 960w, assets/shots/mac-send-zh-md.webp 1600w, assets/shots/mac-send-zh.webp 2560w" sizes="(max-width: 900px) 92vw, 620px" alt="Mac 版：选中 PICO Space Pro，待发送的是一个文件夹、一段录屏和一份 PDF" data-full="assets/shots/mac-send-zh.webp" loading="lazy" decoding="async"></button>
+        </figure>
+      </section>
+      <section class="feature flip" id="headset">
+        <div class="feature-text">
+          <p class="kicker">从头显发送</p>
+          <h2>在头显里挑照片和录屏</h2>
+          <p class="body">PICO 端会扫描整台设备上的文件，按图片、视频、音频、文档、安装包、压缩包分好类，也能按文件夹浏览。缩略图显示文件本身：照片、视频画面、PDF 首页、Office 文档。勾选后点一下最近用过的设备，就发出去了。</p>
+          <ul class="points"><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>网格、大图、列表三种显示，按时间、名称、大小排序</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>勾选文件夹，连同里面的子文件夹一起发送</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>在当前分类或文件夹里按文件名搜索</span></li></ul>
+        </div>
+        <figure class="feature-shot pico">
+          <button class="zoom" type="button" aria-label="PICO 版：图片分类下勾选了三张照片，发送栏里可以直接点 MacBook Pro"><img class="win" src="assets/shots/pico-select-zh-md.webp" srcset="assets/shots/pico-select-zh-sm.webp 960w, assets/shots/pico-select-zh-md.webp 1600w, assets/shots/pico-select-zh.webp 2560w" sizes="(max-width: 900px) 92vw, 620px" alt="PICO 版：图片分类下勾选了三张照片，发送栏里可以直接点 MacBook Pro" data-full="assets/shots/pico-select-zh.webp" loading="lazy" decoding="async"></button>
+        </figure>
+      </section>
+      <section class="feature " id="receive">
+        <div class="feature-text">
+          <p class="kicker">接收</p>
+          <h2>收之前，先看清楚</h2>
+          <p class="body">别的设备发来文件时，会先显示对方的设备、文件名和总大小，由你决定接收还是拒绝。自己常用的电脑可以勾选“以后自动接收”。收完点“打开”就能直接看。</p>
+          <ul class="points"><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>默认每次询问，也可以只自动接收信任的设备</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>收到的文件在“下载/Reality File Transfer”里</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>窗口最小化时照样接收，收到后会提醒你</span></li></ul>
+        </div>
+        <figure class="feature-shot pico">
+          <button class="zoom" type="button" aria-label="PICO 版：MacBook Pro 想发给你 7 个文件，可以接收或拒绝"><img class="win" src="assets/shots/pico-incoming-zh-md.webp" srcset="assets/shots/pico-incoming-zh-sm.webp 960w, assets/shots/pico-incoming-zh-md.webp 1600w, assets/shots/pico-incoming-zh.webp 2560w" sizes="(max-width: 900px) 92vw, 620px" alt="PICO 版：MacBook Pro 想发给你 7 个文件，可以接收或拒绝" data-full="assets/shots/pico-incoming-zh.webp" loading="lazy" decoding="async"></button>
+        </figure>
+      </section>
+      <section class="feature flip" id="resume">
+        <div class="feature-text">
+          <p class="kicker">断点续传</p>
+          <h2>断了，就接着传</h2>
+          <p class="body">Wi‑Fi 掉线、拔掉数据线、对方电脑睡眠时，发送方会自动重连，从对方已经收到的位置继续。自动重试也不行，就在传输记录里点“继续发送”，不用从头再来。</p>
+          <ul class="points"><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>PICO 应用重启后，也能继续上次没发完的文件</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>传输记录可以按发送、接收筛选，直接打开收到的文件</span></li><li><svg class="i" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>同时连着 USB 和 Wi‑Fi 时优先走 USB，拔线后自动退回 Wi‑Fi</span></li></ul>
+        </div>
+        <figure class="feature-shot mac">
+          <button class="zoom" type="button" aria-label="Mac 版传输记录：一次连接中断的发送旁边有“继续发送”按钮"><img class="win" src="assets/shots/mac-history-zh-md.webp" srcset="assets/shots/mac-history-zh-sm.webp 960w, assets/shots/mac-history-zh-md.webp 1600w, assets/shots/mac-history-zh.webp 2560w" sizes="(max-width: 900px) 92vw, 620px" alt="Mac 版传输记录：一次连接中断的发送旁边有“继续发送”按钮" data-full="assets/shots/mac-history-zh.webp" loading="lazy" decoding="async"></button>
+        </figure>
+      </section>
+  </div>
+
+  <section class="facts">
+    <div class="wrap">
+      <h2>细节</h2>
+      <ul class="fact-grid"><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.2 9.1 4.5 4.5 0 0 0 7 18Z"/><path d="m4 4 16 16"/></svg></span><h3>不经过云端</h3><p>文件只在你局域网里的设备之间直接传输，不上传到任何服务器。</p></li><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.5 7-5.5s6.2 1.9 7 5.5"/><path d="m4 4 16 16"/></svg></span><h3>不用注册</h3><p>打开就能用，没有账号，也不用登录。</p></li><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="11" height="8" rx="1.5"/><path d="M1.5 16h13"/><path d="M15.5 10.5h4.2a2.3 2.3 0 0 1 2.3 2.3v1.4a2.3 2.3 0 0 1-2.3 2.3h-.9l-1.1-1.2-1.1 1.2h-1.1"/></svg></span><h3>三端互通</h3><p>PICO、Mac、Windows 之间任意方向发送，也支持 PICO 传 PICO。</p></li><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v14"/><path d="m9 6 3-3 3 3"/><path d="M12 14 7.5 11V8.5"/><circle cx="7.5" cy="7.5" r="1.2"/><path d="m12 12 4.5-2.5V7"/><rect x="15.3" y="5" width="2.4" height="2.4" rx=".4"/><circle cx="12" cy="19" r="2"/></svg></span><h3>USB 优先</h3><p>头显用数据线连着电脑时自动走 USB，比 Wi‑Fi 更稳。</p></li><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.6 3.7 5.6 3.7 9s-1.2 6.4-3.7 9c-2.5-2.6-3.7-5.6-3.7-9S9.5 5.6 12 3Z"/></svg></span><h3>27 种界面语言</h3><p>默认跟随系统语言，也可以在设置里随时切换。</p></li><li><span class="fact-icon"><svg class="i" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="9" width="16" height="11" rx="1.5"/><path d="M3 9h18M12 9v11"/><path d="M12 9c-1.5-3.5-5.5-4-5.5-1.5S10 9 12 9Zm0 0c1.5-3.5 5.5-4 5.5-1.5S14 9 12 9Z"/></svg></span><h3>免费</h3><p>PICO、Mac、Windows 三端都免费。</p></li></ul>
+    </div>
+  </section>
+
+  <section class="download" id="download">
+    <div class="wrap">
+      <p class="kicker">下载</p>
+      <h2>选择你的设备</h2>
+      <p class="sub">当前版本 1.0.1。三端要一起装：电脑和头显都打开应用，才能互相传。</p>
+      <div class="dl-grid">
+        <article class="dl-card" id="dl-mac" data-platform="mac">
+          <div class="dl-head"><span class="dl-icon"><svg class="i" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="11" rx="1.5"/><path d="M1.5 19h21"/></svg></span><div><h3>macOS</h3><p class="req">macOS 13 或更高版本</p></div></div>
+          <div class="dl-btns"><a class="dl-btn primary" href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-mac-arm64.dmg" data-file="mac-arm64"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="dl-label">Apple 芯片（M1 及以后）</span><span class="dl-size">122 MB</span></a><a class="dl-btn " href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-mac-x64.dmg" data-file="mac-x64"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="dl-label">Intel 芯片</span><span class="dl-size">129 MB</span></a></div>
+          <p class="dl-note">首次打开如果提示无法验证开发者：打开“系统设置 → 隐私与安全性”，点“仍要打开”。系统询问是否允许访问“本地网络”时，请选择允许。</p>
+        </article>
+        <article class="dl-card" id="dl-win" data-platform="win">
+          <div class="dl-head"><span class="dl-icon"><svg class="i" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="4" width="19" height="13" rx="1.5"/><path d="M9 21h6M12 17v4"/></svg></span><div><h3>Windows</h3><p class="req">Windows 10 / 11（64 位）</p></div></div>
+          <div class="dl-btns"><a class="dl-btn primary" href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-Setup-1.0.1-win-x64.exe" data-file="win-exe"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="dl-label">安装程序</span><span class="dl-size">107 MB</span></a><a class="dl-btn " href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-win-x64.zip" data-file="win-zip"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="dl-label">免安装版（ZIP）</span><span class="dl-size">146 MB</span></a></div>
+          <p class="dl-note">SmartScreen 拦截时，点“更多信息 → 仍要运行”。防火墙询问时，允许“专用网络”。</p>
+        </article>
+        <article class="dl-card" id="dl-pico" data-platform="pico">
+          <div class="dl-head"><span class="dl-icon"><svg class="i" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 8.5h15a2.5 2.5 0 0 1 2.5 2.5v2.5a2.5 2.5 0 0 1-2.5 2.5h-3.2l-1.6-1.6a2.4 2.4 0 0 0-3.4 0L9.7 16H4.5A2.5 2.5 0 0 1 2 13.5V11a2.5 2.5 0 0 1 2.5-2.5Z"/></svg></span><div><h3>PICO</h3><p class="req">PICO OS 6</p></div></div>
+          <div class="dl-btns"><a class="dl-btn primary" href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/Reality-File-Transfer-1.0.1-pico.apk" data-file="pico"><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg><span class="dl-label">安装包（APK）</span><span class="dl-size">8 MB</span></a></div>
+          <p class="dl-note">在头显的开发者选项里打开 USB 调试，用数据线连上电脑，运行 <code>adb install</code> 安装。首次打开时允许访问媒体；要发送文档、安装包等其他文件，再开启“所有文件访问”。</p>
+        </article>
+      </div>
+      <p class="dl-links"><a href="https://github.com/jason-jm/reality-file-transfer/releases/download/v1.0.1/SHA256SUMS.txt">SHA-256 校验值</a><a href="https://github.com/jason-jm/reality-file-transfer/releases/tag/v1.0.1">版本说明</a><a href="https://github.com/jason-jm/reality-file-transfer/releases">所有版本</a></p>
+      <p class="dl-upgrade">从旧版 PICO Transfer 升级：会沿用原来的接收位置、设备名称、信任列表和传输记录。</p>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap narrow">
+      <p class="kicker">常见问题</p>
+      <h2>用之前可能想知道的</h2>
+      <div class="faq-list"><details><summary><span>找不到对方的设备？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>先确认两台设备连在同一个网络。访客网络和一些公司网络会屏蔽设备之间的广播，这时点“通过 IP 添加设备”，输入对方显示的地址（例如 192.168.1.20）。如果网络开了“客户端隔离”，设备之间完全无法通信，换成普通网络或手机热点就行。</p></details><details><summary><span>传输安全吗？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>文件只在局域网内的设备之间直接传，不经过任何服务器。当前版本的传输没有加密，请在家里、办公室这样可信的网络里使用；在公共网络里保持默认的“每次询问”。详细说明见<a href="privacy.html#zh">隐私说明</a>。</p></details><details><summary><span>收到的文件放在哪？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>电脑上默认在“下载/Reality File Transfer”，可以在设置里换成别的文件夹；PICO 上在“Download/Reality File Transfer”。收到后也可以直接点“打开”。</p></details><details><summary><span>用 USB 传需要什么？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>头显打开开发者模式和 USB 调试，用数据线连到电脑；电脑上要有 adb（例如 Android Platform Tools，应用会自己启动它）。连上以后两边的设备名旁边都会显示 USB，同时连着 Wi‑Fi 时也优先走 USB。</p></details><details><summary><span>传到一半断了怎么办？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>发送方会自动重连并从断点继续；重试几次仍失败时，在传输记录里点“继续发送”。注意：PICO 只授予了媒体权限、没有开启“所有文件访问”时，中断的那个文件会从头重传。</p></details><details><summary><span>为什么电脑提示无法验证开发者？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>桌面版目前还没有做 Apple 公证和 Windows 代码签名。可以先用下载区的 SHA-256 校验值核对文件，再按下载卡片里的步骤打开。</p></details><details><summary><span>要付费或注册吗？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>不需要。三端都免费，也没有账号。</p></details><details><summary><span>支持哪些语言？</span><svg class="i" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></summary><p>简体中文、繁體中文、English、日本語、한국어、Deutsch、Français、Español 等 27 种界面语言和地区，默认跟随系统。</p></details></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <span class="icon md" aria-hidden="true"><img class="l0" src="assets/icon/bg.webp" alt=""><img class="l1" src="assets/icon/fg2.webp" alt=""><img class="l2" src="assets/icon/fg3.webp" alt=""></span>
+    <div>
+      <p>Reality File Transfer 是 <a href="https://jason-jm.github.io/reality-team/">Reality 系列</a>的一员，由 The Reality Team 开发。</p>
+      <p class="foot-links"><a href="privacy.html#zh">隐私说明</a><a href="https://github.com/jason-jm/reality-file-transfer/releases">版本说明</a><a href="mailto:therealityteam2026@gmail.com">联系我们</a><a href="en/" hreflang="en" lang="en">English</a></p>
+      <p class="copy">© 2026 The Reality Team</p>
+    </div>
+  </div>
+</footer>
+
+<dialog class="lightbox" aria-label="放大查看"><button class="lb-close" type="button" aria-label="关闭">×</button><img alt=""></dialog>
+</body>
+</html>
