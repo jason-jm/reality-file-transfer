@@ -106,6 +106,22 @@ def page(key):
           <p class="dl-note">{p['note']}</p>
         </article>""")
 
+    hdl = []
+    for os_, main, title, label, alt, alt_label in t["hero_dl"]:
+        size = f'{mb(FILES[main][1])} {t["size_unit"]}'
+        alt_href = alt if alt.startswith("#") else url(alt)
+        alt_text = alt_label if alt.startswith("#") else f'{alt_label} · {mb(FILES[alt][1])} {t["size_unit"]}'
+        extra = ""
+        if os_ == "mac":  # site.js swaps the two Mac builds when the GPU says Intel
+            extra = (f' data-intel-href="{url(alt)}" data-intel-small="{html.escape(t["hero_dl_intel"])} · {mb(FILES[alt][1])} {t["size_unit"]}"'
+                     f' data-intel-alt-href="{url(main)}" data-intel-alt="{html.escape(t["hero_dl_alt_arm"])} · {size}"')
+        hdl.append(f"""
+        <div class="hdl" data-os="{os_}"{extra}>
+          <a class="hdl-main" href="{url(main)}"><span class="hdl-icon">{svg(os_, 22, 1.7)}</span><span class="hdl-text"><b>{html.escape(title)}</b><small>{html.escape(label)} · {size}</small></span>{svg('down', 18, 2)}</a>
+          <a class="hdl-alt" href="{alt_href}">{html.escape(alt_text)}</a>
+        </div>""")
+    hero_dl = "".join(hdl) + "\n      "
+
     faq = "".join(
         f'<details><summary><span>{html.escape(q)}</span>{svg("plus", 18, 2)}</summary><p>{fill(a)}</p></details>'
         for q, a in t["faq"])
@@ -158,13 +174,7 @@ def page(key):
       <p class="eyebrow">{t['eyebrow']}</p>
       <h1>{t['h1']}</h1>
       <p class="lede">{html.escape(t['lede'])}</p>
-      <div class="cta" data-cta>
-        <a class="btn grad big" href="#download" data-primary
-           data-mac="{url('mac-arm64')}" data-win="{url('win-exe')}" data-pico="{url('pico')}"
-           data-label-mac="{html.escape(t['cta_mac'])}" data-label-win="{html.escape(t['cta_win'])}" data-label-pico="{html.escape(t['cta_pico'])}">{svg('down', 20, 2)}<span>{html.escape(t['cta_any'])}</span></a>
-        <a class="btn ghost big" href="#download">{html.escape(t['cta_more'])}</a>
-      </div>
-      <p class="cta-alt" data-intel hidden>{fill(t['cta_intel'])}</p>
+      <div class="hdl-row">{hero_dl}</div>
       <p class="meta">{' · '.join(f'<span>{html.escape(x)}</span>' for x in t['meta'].split(' · '))}</p>
     </div>
     <div class="stage">

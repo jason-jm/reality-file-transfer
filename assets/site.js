@@ -17,14 +17,18 @@
     } catch { return false; }
   };
 
-  const btn = document.querySelector('[data-primary]');
-  if (btn && os) {
-    let href = btn.dataset[os];
-    if (os === 'mac' && intelMac()) href = document.querySelector('[data-file="mac-x64"]').href;
-    btn.href = href;
-    btn.querySelector('span').textContent = btn.dataset['label' + os[0].toUpperCase() + os.slice(1)];
-    if (os === 'mac') document.querySelector('[data-intel]').hidden = false;
+  // Highlight this device's button and download card; on an Intel Mac swap the two Mac builds.
+  if (os) {
+    const tile = document.querySelector(`.hdl[data-os="${os}"]`);
+    tile?.classList.add('here');
     document.getElementById('dl-' + os)?.classList.add('here');
+    if (os === 'mac' && tile && intelMac()) {
+      const main = tile.querySelector('.hdl-main'), alt = tile.querySelector('.hdl-alt');
+      main.href = tile.dataset.intelHref;
+      main.querySelector('small').textContent = tile.dataset.intelSmall;
+      alt.href = tile.dataset.intelAltHref;
+      alt.textContent = tile.dataset.intelAlt;
+    }
   }
 
   // Screenshots open at full size.
