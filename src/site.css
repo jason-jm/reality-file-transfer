@@ -71,8 +71,10 @@ code { font: .92em/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; b
 .hero-icon { display: block; margin: 0 auto; box-shadow: 0 1px 0 rgba(255,255,255,.5) inset, 0 22px 40px -18px rgba(30,40,90,.6); }
 .eyebrow { margin-top: 20px; display: inline-flex; gap: 8px; font-size: 13.5px; font-weight: 600; letter-spacing: .06em; color: var(--iris-ink);
   padding: 6px 14px; border-radius: 999px; background: rgba(255,255,255,.62); border: 1px solid rgba(255,255,255,.8); }
-h1 { margin-top: 18px; font: 700 clamp(36px, 5.2vw, 64px)/1.08 var(--display); letter-spacing: -.03em; text-wrap: balance; }
+h1 { margin-top: 26px; font: 700 clamp(36px, 5.2vw, 64px)/1.08 var(--display); letter-spacing: -.03em; text-wrap: balance; }
 html[lang="zh-CN"] h1 { letter-spacing: -.005em; line-height: 1.16; }
+.h1-devices { display: block; width: fit-content; margin: 0 auto .32em; font-size: .46em; line-height: 1.2; letter-spacing: 0; font-weight: 700;
+  background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 html[lang="zh-CN"] :is(h1, h2) { word-break: keep-all; overflow-wrap: anywhere; }
 @media (min-width: 721px) { html[lang="zh-CN"] :is(.lede, .sub) { word-break: keep-all; overflow-wrap: anywhere; } }
 .lede { margin: 22px auto 0; max-width: 720px; font-size: clamp(16px, 1.5vw, 18.5px); line-height: 1.7; color: var(--ink-2); text-wrap: pretty; }
@@ -98,8 +100,8 @@ html[lang="zh-CN"] :is(h1, h2) { word-break: keep-all; overflow-wrap: anywhere; 
 .meta span { white-space: nowrap; }
 .stage { position: relative; width: min(1120px, 100% - 40px); margin: 40px auto 0; padding-bottom: 72px; }
 .stage .zoom { display: block; padding: 0; border: 0; background: none; cursor: zoom-in; }
-.stage-pico { width: 82%; margin-left: auto; }
-.stage-mac { position: absolute; left: 0; bottom: 30px; width: 46%; }
+.stage-pico { width: 80%; margin-inline: auto; }
+.stage-mac { position: absolute; left: 1%; bottom: 26px; width: 44%; }
 .stage .win { filter: var(--shadow-win); }
 
 /* ------------------------------------------------------------------ shared section type */

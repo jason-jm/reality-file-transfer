@@ -171,7 +171,7 @@ def page(key):
     <div class="hero-bg" aria-hidden="true"></div>
     <div class="hero-in">
       <span class="icon xl hero-icon" aria-hidden="true"><img class="l0" src="{up}assets/icon/bg.webp" alt=""><img class="l1" src="{up}assets/icon/fg2.webp" alt=""><img class="l2" src="{up}assets/icon/fg3.webp" alt=""></span>
-      <p class="eyebrow">{t['eyebrow']}</p>
+      {f'<p class="eyebrow">{t["eyebrow"]}</p>' if t['eyebrow'] else ''}
       <h1>{t['h1']}</h1>
       <p class="lede">{html.escape(t['lede'])}</p>
       <div class="hdl-row">{hero_dl}</div>
