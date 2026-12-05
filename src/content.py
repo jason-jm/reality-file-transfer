@@ -22,7 +22,7 @@ T = {
         "nav": [("#how", "怎么用"), ("#features", "功能"), ("#download", "下载"), ("#faq", "常见问题")],
         "nav_cta": "下载",
         "eyebrow": "",
-        "h1": "<span class=\"h1-devices\">PICO Space Pro · Mac · Windows</span>三端互传，局域网直连。",
+        "h1": "<span class=\"h1-devices\"><b class=\"pico\">PICO Space Pro</b><i> · </i><b>Mac</b><i> · </i><b>Windows</b></span><span class=\"h1-sub\">三端互传，局域网直连。</span>",
         "lede": "Reality File Transfer 让 PICO Space Pro、Mac 和 Windows PC 在同一个局域网里自动找到彼此，任意方向互传文件和整个文件夹。文件在设备之间直接传输，不经过云端，也不需要注册账号。",
         # top-of-page downloads: (os, main file, title, main label, alternate file or #anchor, alternate label)
         "hero_dl": [("mac", "mac-arm64", "下载 Mac 版", "Apple 芯片", "mac-x64", "Intel 芯片版"),
@@ -103,7 +103,7 @@ T = {
         "nav": [("#how", "How it works"), ("#features", "Features"), ("#download", "Download"), ("#faq", "FAQ")],
         "nav_cta": "Download",
         "eyebrow": "",
-        "h1": "<span class=\"h1-devices\">PICO Space Pro · Mac · Windows</span>Files between all three,<br>straight over your network.",
+        "h1": "<span class=\"h1-devices\"><b class=\"pico\">PICO Space Pro</b><i> · </i><b>Mac</b><i> · </i><b>Windows</b></span><span class=\"h1-sub\">Send files between all three.</span>",
         "lede": "Reality File Transfer lets PICO Space Pro, Macs and Windows PCs on the same network find each other and send files and whole folders in any direction. Files go straight from device to device, with no cloud and no account.",
         "hero_dl": [("mac", "mac-arm64", "Download for Mac", "Apple silicon", "mac-x64", "Intel version"),
                     ("win", "win-exe", "Download for Windows", "Installer", "win-zip", "Portable ZIP"),

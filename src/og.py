@@ -7,8 +7,8 @@ import os, subprocess, sys, tempfile
 ROOT = os.path.abspath(sys.argv[1] if len(sys.argv) > 1 else ".")
 CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 TEXT = {
-    "zh": ("<span class=d>PICO Space Pro · Mac · Windows</span>三端互传，<br>局域网直连。", "文件和整个文件夹，不经过云端，不用账号"),
-    "en": ("<span class=d>PICO Space Pro · Mac · Windows</span>Files between all three,<br>straight over your network.", "Files and whole folders, no cloud, no account"),
+    "zh": ("<span class=d>PICO Space Pro</span>Mac · Windows<br><span class=s>三端互传，局域网直连。</span>", "文件和整个文件夹，不经过云端，不用账号"),
+    "en": ("<span class=d>PICO Space Pro</span>Mac · Windows<br><span class=s>Send files between all three.</span>", "Files and whole folders, no cloud, no account"),
 }
 for lang, (h, sub) in TEXT.items():
     a = f"file://{ROOT}/assets"
@@ -20,8 +20,9 @@ body::after{{content:"";position:absolute;inset:0;background:radial-gradient(70%
 .brand{{display:flex;align-items:center;gap:14px;font-weight:700;font-size:24px}}
 .ic{{position:relative;width:64px;height:64px;border-radius:50%;overflow:hidden;box-shadow:0 14px 26px -12px rgba(20,30,70,.6)}}
 .ic img{{position:absolute;inset:0;width:100%;height:100%}}
-h1{{margin:44px 0 0;font-size:{48 if lang == 'zh' else 34}px;line-height:1.16;letter-spacing:{'0' if lang == 'zh' else '-.02em'}}}
-.d{{display:block;margin-bottom:14px;font-size:24px;letter-spacing:0;background:linear-gradient(135deg,#6A5CFF,#B15CFF);-webkit-background-clip:text;color:transparent}}
+h1{{margin:44px 0 0;font-size:{54 if lang == 'zh' else 50}px;line-height:1.16;letter-spacing:{'0' if lang == 'zh' else '-.02em'}}}
+.s{{display:block;margin-top:14px;font-size:.62em}}
+.d{{display:block;letter-spacing:-.01em;background:linear-gradient(135deg,#6A5CFF,#B15CFF);-webkit-background-clip:text;color:transparent}}
 p{{margin:22px 0 0;font-size:21px;color:#3A4152;max-width:{400 if lang == 'zh' else 330}px;line-height:1.45}}
 .w1{{position:absolute;right:-60px;top:96px;width:640px;z-index:1;filter:drop-shadow(0 24px 30px rgba(28,36,72,.25))}}
 .w2{{position:absolute;right:310px;top:356px;width:330px;z-index:2;filter:drop-shadow(0 20px 26px rgba(0,0,0,.35))}}
